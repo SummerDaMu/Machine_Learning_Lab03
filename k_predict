@@ -1,0 +1,22 @@
+\begin{table}
+
+\caption{\label{tab:tab:ridge_results}Comparison of Manual\_K and Output for the First 10 Points}
+\centering
+\begin{tabular}[t]{rrr}
+\toprule
+Data & Manual\_k & Pre\_Result\\
+\midrule
+1 & -1.070 & -1.070\\
+2 & 1.000 & 1.000\\
+3 & 1.000 & 1.000\\
+4 & -1.000 & -1.000\\
+5 & -1.000 & -1.000\\
+\addlinespace
+6 & 1.000 & 1.000\\
+7 & -0.859 & -0.859\\
+8 & -1.000 & -1.000\\
+9 & 1.000 & 1.000\\
+10 & -1.000 & -1.000\\
+\bottomrule
+\end{tabular}
+\end{table}
